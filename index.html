@@ -1,0 +1,764 @@
+<!DOCTYPE html>
+<html lang="en" class="loading">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Renaissance Revival &mdash; a cinematic journey through Villa Torlonia</title>
+<meta name="description" content="An interactive, scroll-driven documentary on Renaissance Revival architecture, art and craftsmanship, filmed through the Casino Nobile at Villa Torlonia.">
+<meta name="theme-color" content="#0d0c0b">
+<link rel="preload" href="assets/fonts/cormorant-garamond-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/posters/01-approach.jpg" as="image" fetchpriority="high">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div id="vh-probe" aria-hidden="true"></div>
+
+<!-- LOADING SCREEN -->
+<div id="loader" role="status" aria-live="polite">
+  <div class="ld-inner">
+    <p class="ld-kicker">A cinematic journey</p>
+    <h1 class="ld-title">Renaissance<br>Revival</h1>
+    <p class="ld-sub">Preparing the archive&hellip;</p>
+    <div class="ld-bar"><i></i></div>
+    <p class="ld-pct">0%</p>
+  </div>
+</div>
+
+<!-- HUD: menu + progress -->
+<header class="hud">
+  <div class="prog" aria-live="off"><span class="pn">01</span><span class="ps"> / 17</span><span class="pname">Introduction</span></div>
+  <div class="hud-actions"><button class="focus-btn" type="button" aria-pressed="false" title="Toggle reading focus">Focus</button><button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="bars" aria-hidden="true"><i></i><i></i></span><span class="lbl">Chapters</span></button></div>
+</header>
+<div class="rail" aria-hidden="true"><i></i></div>
+
+<nav id="menu" class="menu" aria-label="Chapters" hidden>
+  <div class="menu-head"><span class="kicker">Journey map</span><p>Select a chapter to jump directly into the archive.</p></div>
+  <button class="menu-close" type="button" aria-label="Close chapter menu">Close</button>
+  <ol class="menu-list"></ol>
+</nav>
+
+<noscript><p style="position:fixed;z-index:999;inset:auto 0 0 0;background:#000;color:#eee;padding:1rem;text-align:center;font:14px sans-serif">This experience needs JavaScript enabled.</p></noscript>
+
+<main id="main">
+
+  <section class="stage-section cinema" id="cinema" style="--len:3060" aria-label="Chapters 1 to 6: the approach, threshold, interior, details and art">
+    <i class="marker" data-chapter="1" data-name="Introduction" data-menu="Intro" data-u="0" data-go="0"></i>
+    <i class="marker" data-chapter="2" data-name="The Approach" data-menu="Approach" data-u="140" data-go="270"></i>
+    <i class="marker" data-chapter="3" data-name="Crossing the Threshold" data-menu="Threshold" data-u="500" data-go="650"></i>
+    <i class="marker" data-chapter="4" data-name="The Grand Interior" data-menu="Interior" data-u="860" data-go="1050"></i>
+    <i class="marker" data-chapter="5" data-name="Architecture in Detail" data-menu="Detail" data-u="1560" data-go="1670"></i>
+    <i class="marker" data-chapter="6" data-name="Art &amp; Frescoes" data-menu="Art" data-u="2620" data-go="2740"></i>
+    <div class="stage">
+      <video class="layer-video" data-src="assets/videos/01-approach.mp4" poster="assets/posters/01-approach.jpg"
+        data-alpha="-1,-1,500,560" data-scrub="140,540" muted playsinline preload="none" disablepictureinpicture
+        disableremoteplayback tabindex="-1" role="img" aria-label="Slow camera approach toward the columned portico of Villa Torlonia's Casino Nobile"></video>
+      <video class="layer-video" data-src="assets/videos/02-threshold.mp4" data-poster="assets/posters/02-threshold.jpg"
+        data-alpha="500,560,860,920" data-scrub="500,900" muted playsinline preload="none" disablepictureinpicture
+        disableremoteplayback tabindex="-1" role="img" aria-label="Camera moving through the entrance of Casino Nobile into a long marble corridor"></video>
+      <video class="layer-video" data-src="assets/videos/03-grand-interior.mp4" data-poster="assets/posters/03-grand-interior.jpg"
+        data-alpha="860,920,1560,1620" data-scrub="860,1560" muted playsinline preload="none" disablepictureinpicture
+        disableremoteplayback tabindex="-1" role="img" aria-label="Camera gliding through a palace hall with arches, chandeliers and a marble floor"></video>
+      <video class="layer-video" data-src="assets/videos/04-architectural-details.mp4" data-poster="assets/posters/04-architectural-details.jpg"
+        data-alpha="1560,1620,1960,2000" data-scrub="1560,1940" muted playsinline preload="none" disablepictureinpicture
+        disableremoteplayback tabindex="-1" role="img" aria-label="Camera studying carved wooden doors, inlaid panelling, gilded plaster and marble arches"></video>
+      <div class="layer dark" data-alpha="1900,1960,2660,2700"></div>
+      <div class="still s1">
+        <div class="frame" data-alpha="1960,2020,2120,2180" data-reveal="inset">
+          <div class="media" data-zoom="1.08,1.0,1960,2180" data-drift="-1.6,1.6,1960,2180">
+            <img data-src="assets/images/refs/ref-11.jpg" alt="Painted ceiling with sky-blue panels, gilded roundels and geometric moulding." decoding="async">
+          </div>
+        </div>
+        <div class="cap still-cap" data-alpha="1990,2050,2100,2150" data-rise="26">
+          <span class="kicker">05 &middot; Detail I</span>
+          <h3>Ceiling &amp; moulding</h3><p>Geometry organises the surface: roundels, bands and painted panels turn a ceiling into a composed field.</p>
+        </div>
+      </div>
+      <div class="still s2">
+        <div class="frame" data-alpha="2140,2200,2300,2360" data-reveal="inset">
+          <div class="media" data-zoom="1.08,1.0,2140,2360" data-drift="-1.6,1.6,2140,2360">
+            <img data-src="assets/images/refs/ref-01.jpg" alt="Cream double doors with gilded ornament beside a curtain and an upholstered chair." decoding="async">
+          </div>
+        </div>
+        <div class="cap still-cap" data-alpha="2170,2230,2280,2330" data-rise="26">
+          <span class="kicker">05 &middot; Detail II</span>
+          <h3>Doors, panelling &amp; gilt</h3><p>Even the threshold is designed: doors are framed and ornamented as part of the wall, not hung within it.</p>
+        </div>
+      </div>
+      <div class="still s3">
+        <div class="frame" data-alpha="2320,2380,2480,2540" data-reveal="inset">
+          <div class="media" data-zoom="1.08,1.0,2320,2540" data-drift="-1.6,1.6,2320,2540">
+            <img data-src="assets/images/sala-di-alessandro-fortezza.jpg" alt="Detail of Sala di Alessandro: a Greek-key frieze, gilded capitals and a painted allegorical figure with a lion." decoding="async">
+          </div>
+        </div>
+        <div class="cap still-cap" data-alpha="2350,2410,2460,2510" data-rise="26">
+          <span class="kicker">05 &middot; Detail III</span>
+          <h3>Frieze &amp; pilaster</h3><p>A meander frieze, gilded capitals and a framed allegory: ornament is layered, ordered and precise.</p>
+        </div>
+      </div>
+      <div class="still s4">
+        <div class="frame" data-alpha="2500,2560,2620,2680" data-reveal="inset">
+          <div class="media" data-zoom="1.08,1.0,2500,2680" data-drift="-1.6,1.6,2500,2680">
+            <img data-src="assets/images/refs/ref-06.jpg" alt="Interior with arched painted lunettes, gilded pilasters and a coffered ceiling." decoding="async">
+          </div>
+        </div>
+        <div class="cap still-cap" data-alpha="2530,2590,2600,2650" data-rise="26">
+          <span class="kicker">05 &middot; Detail IV</span>
+          <h3>Arch &amp; pilaster</h3><p>Arches, pilasters and painted lunettes divide the wall into a rhythm of framed fields.</p>
+        </div>
+      </div>
+      <video class="layer-video" data-src="assets/videos/05-art-gallery.mp4" data-poster="assets/posters/05-art-gallery.jpg"
+        data-alpha="2620,2680,99999,99999" data-scrub="2620,3020" muted playsinline preload="none" disablepictureinpicture
+        disableremoteplayback tabindex="-1" role="img" aria-label="Camera moving past gilded frames, portraits and sculpture in a gallery"></video>
+
+      <div class="veil" data-curve="0:0.9,60:0.9,150:0.12,99999:0.12"></div>
+      <div class="vignette"></div>
+
+      <!-- 01 INTRODUCTION -->
+      <div class="cap cap-intro" data-alpha="-1,-1,50,130">
+        <p class="kicker">Chapter 01 &mdash; Introduction</p>
+        <h1 class="title" data-split aria-label="Renaissance Revival"><span>Renaissance</span> <span>Revival</span></h1>
+        <p class="lede">Architecture, art and the return of classical ideals.</p>
+        <p class="cue"><span class="cue-line"></span>Scroll to enter</p>
+      </div>
+
+      <!-- 02 APPROACH -->
+      <div class="cap bl" data-alpha="200,260,460,520" data-rise="30">
+        <span class="num">02</span>
+        <span class="kicker">Chapter 02</span>
+        <h2>The Approach</h2>
+        <p>Renaissance Revival architecture looked to earlier European traditions while reinterpreting them through the architectural culture of the 19th century.</p>
+      </div>
+
+      <!-- 03 THRESHOLD -->
+      <div class="cap br" data-alpha="570,630,830,890" data-rise="30">
+        <span class="num">03</span>
+        <span class="kicker">Chapter 03</span>
+        <h2>Crossing the Threshold</h2>
+        <p>Passing from exterior to interior reveals how Renaissance Revival ideas continue inside &mdash; through spatial organisation, ornament and symmetry. The order of the fa&ccedil;ade is carried through the door.</p>
+      </div>
+
+      <!-- 04 GRAND INTERIOR -->
+      <div class="cap bl" data-alpha="900,950,990,1050" data-rise="30">
+        <span class="num">04</span>
+        <span class="kicker">Chapter 04</span>
+        <h2>The Grand Interior</h2>
+      </div>
+      <div class="cap note pos-l1" data-alpha="1030,1070,1120,1170" data-rise="24">
+        <span class="note-line"></span><span class="kicker">01 / 05</span>
+        <h3>Classical proportion</h3><p>Height, width and rhythm are kept in measured relation, so the hall reads as ordered rather than merely large.</p>
+      </div>
+      <div class="cap note pos-r1" data-alpha="1145,1185,1235,1285" data-rise="24">
+        <span class="note-line"></span><span class="kicker">02 / 05</span>
+        <h3>Symmetry</h3><p>Arches, doors and windows repeat on either side of the centre line.</p>
+      </div>
+      <div class="cap note pos-l2" data-alpha="1260,1300,1350,1400" data-rise="24">
+        <span class="note-line"></span><span class="kicker">03 / 05</span>
+        <h3>Marble</h3><p>Polished stone underfoot and on the walls gives the space weight, reflection and permanence.</p>
+      </div>
+      <div class="cap note pos-r2" data-alpha="1375,1415,1465,1515" data-rise="24">
+        <span class="note-line"></span><span class="kicker">04 / 05</span>
+        <h3>Ornament</h3><p>Gilding and moulding mark edges, transitions and the most important surfaces.</p>
+      </div>
+      <div class="cap note pos-c" data-alpha="1490,1530,1580,1640" data-rise="24">
+        <span class="note-line"></span><span class="kicker">05 / 05</span>
+        <h3>Architectural axis</h3><p>A long central axis leads the eye — and the visitor — through one space into the next.</p>
+      </div>
+
+      <!-- 05 DETAIL -->
+      <div class="cap bl" data-alpha="1600,1650,1780,1850" data-rise="30">
+        <span class="num">05</span>
+        <span class="kicker">Chapter 05</span>
+        <h2>Architecture in Detail</h2>
+        <p>Carved doors, moulded plaster, columns and inlaid stone: the small scale where craftsmanship carries the style.</p>
+      </div>
+      <div class="cap tick" data-alpha="1580,1610,1670,1700"><span></span>Carved woodwork</div>
+      <div class="cap tick" data-alpha="1690,1720,1790,1815"><span></span>Panelling &amp; inlay</div>
+      <div class="cap tick" data-alpha="1800,1830,1885,1910"><span></span>Plaster &amp; gilding</div>
+      <div class="cap tick" data-alpha="1895,1920,1955,1985"><span></span>Marble arches</div>
+
+      <!-- 06 ART -->
+      <div class="cap bl" data-alpha="2690,2750,2930,3000" data-rise="30">
+        <span class="num">06</span>
+        <span class="kicker">Chapter 06</span>
+        <h2>Art &amp; Frescoes</h2>
+        <p>Painting, sculpture and architecture are designed to be read together. Keep scrolling &mdash; the gallery moves sideways.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hgallery" id="art-gallery" data-hg data-speed="1.15" aria-label="Chapter 6 gallery of frescoed rooms">
+    <div class="hg-stage">
+      <div class="hg-track">
+        <div class="hg-intro">
+          <span class="kicker">Chapter 06 &middot; Gallery</span>
+          <h2>Rooms that<br><em>are</em> paintings</h2>
+          <p>In these interiors, fresco, gilding and architecture are not separate layers. They are composed together.</p>
+        </div>
+      <figure class="hg-panel" style="--ar:0.9428">
+        <div class="hg-img"><img src="assets/images/sala-di-alessandro.jpg" alt="Interior of Sala di Alessandro: a painted ceiling, crystal chandeliers, niches with statues and a mosaic floor." loading="lazy" decoding="async"></div>
+        <figcaption><span class="idx">01</span><b>Sala di Alessandro</b><em>Round hall with a painted ceiling, chandeliers and statuary in niches.</em></figcaption>
+      </figure>
+      <figure class="hg-panel down" style="--ar:0.7077">
+        <div class="hg-img"><img src="assets/images/camera-di-psiche.jpg" alt="Ceiling of Camera di Psiche with grotesque ornament, gilded scrolls and painted mythological medallions." loading="lazy" decoding="async"></div>
+        <figcaption><span class="idx">02</span><b>Camera di Psiche</b><em>Frescoed ceiling with grotesque ornament and painted medallions.</em></figcaption>
+      </figure>
+      <figure class="hg-panel up" style="--ar:1.4457">
+        <div class="hg-img"><img src="assets/images/sala-di-bacco.jpg" alt="Sala di Bacco: arched painted lunettes, framed fresco panels and decorative pilasters." loading="lazy" decoding="async"></div>
+        <figcaption><span class="idx">03</span><b>Sala di Bacco</b><em>Painted lunettes, framed panels and grotesques on every wall.</em></figcaption>
+      </figure>
+      <figure class="hg-panel down" style="--ar:1.5000">
+        <div class="hg-img"><img src="assets/images/camera-dei-poeti.jpg" alt="Ceiling of the Camera dei Poeti e degli Artisti Italiani with portrait medallions and intricate geometric decoration." loading="lazy" decoding="async"></div>
+        <figcaption><span class="idx">04</span><b>Camera dei Poeti</b><em>A ceiling of geometry and portrait medallions.</em></figcaption>
+      </figure>
+      <figure class="hg-panel" style="--ar:1.5000">
+        <div class="hg-img"><img src="assets/images/camera-egizia.jpg" alt="Camera Egizia: painted scenes in framed panels between pilasters above a patterned marble floor." loading="lazy" decoding="async"></div>
+        <figcaption><span class="idx">05</span><b>Camera Egizia</b><em>Painted scenes set within a faux-stone architectural frame.</em></figcaption>
+      </figure>
+      <figure class="hg-panel up" style="--ar:1.2290">
+        <div class="hg-img"><img src="assets/images/sala-di-alessandro-fortezza.jpg" alt="Painted allegory of Fortitude, a seated woman with a lion, in an octagonal frame under a Greek-key frieze." loading="lazy" decoding="async"></div>
+        <figcaption><span class="idx">06</span><b>Allegory of Fortitude</b><em>A painted figure with a lion inside a gilded octagonal frame.</em></figcaption>
+      </figure>
+        <div class="hg-outro"><span class="kicker">Next</span><h2>The Rooms</h2></div>
+      </div>
+      <div class="hg-progress" aria-hidden="true"><i></i></div>
+    </div>
+  </section>
+
+  <section class="stage-section rooms" id="rooms" style="--len:1300" aria-label="Chapter 7: the rooms">
+    <i class="marker" data-chapter="7" data-name="The Rooms" data-menu="Rooms" data-u="0" data-go="45"></i>
+    <div class="stage">
+      <div class="room-layer full" data-alpha="-1,-1,230,290" data-i="0">
+        <div class="media" data-zoom="1.03,1.12,-30,290">
+          <div class="drag"><img data-src="assets/images/sala-di-alessandro.jpg" alt="Sala di Alessandro: a circular hall with a painted ceiling, two crystal chandeliers, statues in niches and a patterned marble floor." decoding="async"></div>
+        </div>
+      </div>
+      <div class="room-layer portrait" data-alpha="230,290,490,550" data-i="1">
+        <div class="media" data-zoom="1.03,1.12,230,550">
+          <div class="drag"><img data-src="assets/images/camera-di-psiche.jpg" alt="Camera di Psiche: a tall view of a ceiling covered with grotesque ornament, gilded scrolls and painted medallions." decoding="async"></div>
+        </div>
+      </div>
+      <div class="room-layer full" data-alpha="490,550,750,810" data-i="2">
+        <div class="media" data-zoom="1.03,1.12,490,810">
+          <div class="drag"><img data-src="assets/images/sala-di-bacco.jpg" alt="Sala di Bacco: arched lunettes with painted mythological scenes, framed panels and ornamental pilasters." decoding="async"></div>
+        </div>
+      </div>
+      <div class="room-layer full" data-alpha="750,810,1010,1070" data-i="3">
+        <div class="media" data-zoom="1.03,1.12,750,1070">
+          <div class="drag"><img data-src="assets/images/camera-dei-poeti.jpg" alt="Camera dei Poeti: an ornate ceiling with geometric coffers, gilded ornament and painted portrait medallions above an arched opening." decoding="async"></div>
+        </div>
+      </div>
+      <div class="room-layer full" data-alpha="1010,1070,99999,99999" data-i="4">
+        <div class="media" data-zoom="1.03,1.12,1010,1330">
+          <div class="drag"><img data-src="assets/images/camera-egizia.jpg" alt="Camera Egizia: painted scenes in framed panels between grey pilasters above an inlaid marble floor, with two benches." decoding="async"></div>
+        </div>
+      </div>
+      <div class="veil grade"></div>
+      <div class="vignette"></div>
+      <div class="cap room-cap left" data-alpha="10,60,190,240" data-rise="30">
+        <span class="kicker">Chapter 07 &middot; Room 1 / 5</span>
+        <h2>Sala di Alessandro</h2>
+        <p>An interior where painted decoration, architectural framing and classical references work together to create a theatrical historical environment.</p>
+        <span class="credit">Painted vault &middot; niches with statuary &middot; inlaid floor</span>
+      </div>
+      <div class="cap room-cap left" data-alpha="290,345,450,500" data-rise="30">
+        <span class="kicker">Chapter 07 &middot; Room 2 / 5</span>
+        <h2>Camera di Psiche</h2>
+        <p>Delicate grotesque ornament and painted medallions are organised inside a symmetrical framework, so the ceiling reads as a composed, almost architectural surface.</p>
+        <span class="credit">Frescoes: Pietro Paoletti (as titled in the source photograph)</span>
+      </div>
+      <div class="cap room-cap right" data-alpha="550,605,710,760" data-rise="30">
+        <span class="kicker">Chapter 07 &middot; Room 3 / 5</span>
+        <h2>Sala di Bacco</h2>
+        <p>Arches, framed panels and painted lunettes divide the walls into a sequence of architectural and pictorial fields.</p>
+        <span class="credit">Frescoes: Francesco Podesti &middot; Grotesques: G.&nbsp;B. Caretti (as titled in the source photograph)</span>
+      </div>
+      <div class="cap room-cap left" data-alpha="810,865,970,1020" data-rise="30">
+        <span class="kicker">Chapter 07 &middot; Room 4 / 5</span>
+        <h2>Camera dei Poeti e degli Artisti Italiani</h2>
+        <p>Geometric coffering and gilded ornament frame portrait medallions, turning the ceiling into a gallery of poets and artists.</p>
+        <span class="credit">Portraits: Pietro Paoletti (as titled in the source photograph)</span>
+      </div>
+      <div class="cap room-cap right" data-alpha="1070,1125,99999,99999" data-rise="30">
+        <span class="kicker">Chapter 07 &middot; Room 5 / 5</span>
+        <h2>Camera Egizia</h2>
+        <p>Named for its Egyptian theme, this room shows that nineteenth-century revivalism could look beyond a single past.</p>
+        <span class="credit">Paintings: Luigi Fioroni (as titled in the source photograph)</span>
+      </div>
+      <ol class="dots" data-index aria-hidden="true"><li data-for="0"><span></span>Sala di Alessandro</li><li data-for="1"><span></span>Camera di Psiche</li><li data-for="2"><span></span>Sala di Bacco</li><li data-for="3"><span></span>Camera dei Poeti</li><li data-for="4"><span></span>Camera Egizia</li></ol>
+      <div class="drag-hint" aria-hidden="true"><span class="arr">&#8592;</span> Drag to look around <span class="arr">&#8594;</span>
+        <small>Simulated viewpoint from a single photograph &mdash; not a true 360&deg; panorama</small></div>
+    </div>
+  </section>
+
+  <section class="stage-section craft" id="craft" style="--len:1220" aria-label="Chapter 8: materials and craftsmanship">
+    <i class="marker" data-chapter="8" data-name="Materials &amp; Craftsmanship" data-menu="Craft" data-u="0" data-go="150"></i>
+    <div class="stage">
+      <div class="cap center craft-title" data-alpha="-1,-1,60,125" data-rise="30">
+        <span class="num">08</span>
+        <span class="kicker">Chapter 08</span>
+        <h2>Materials &amp; <em>Craftsmanship</em></h2>
+        <p>Style is only an idea until hands give it substance.</p>
+      </div>
+      <div class="mat img-r">
+        <div class="mat-img" data-alpha="80,160,290,370" data-reveal="curtain" data-i="0">
+          <div class="media" data-zoom="1.12,1.0,80,370"><img data-src="assets/images/frames/material-marble.jpg" alt="Veined marble pilasters and moulded arches catching soft light." decoding="async"></div>
+        </div>
+        <div class="cap mat-word" data-alpha="120,175,290,350" data-rise="60" aria-hidden="true">Marble</div>
+        <div class="cap mat-copy" data-alpha="150,205,290,340" data-rise="26">
+          <span class="kicker">Material 1 / 5</span>
+          <h2>Marble</h2>
+          <p>Polished stone gives interiors weight, coolness and permanence — a material long associated with classical architecture.</p>
+        </div>
+      </div>
+      <div class="mat img-l">
+        <div class="mat-img" data-alpha="300,380,510,590" data-reveal="curtain" data-i="1">
+          <div class="media" data-zoom="1.12,1.0,300,590"><img data-src="assets/images/frames/material-wood.jpg" alt="Deeply carved scrollwork on a dark wooden door." decoding="async"></div>
+        </div>
+        <div class="cap mat-word" data-alpha="340,395,510,570" data-rise="60" aria-hidden="true">Wood</div>
+        <div class="cap mat-copy" data-alpha="370,425,510,560" data-rise="26">
+          <span class="kicker">Material 2 / 5</span>
+          <h2>Wood</h2>
+          <p>Carved doors, panelling and coffered ceilings bring warmth and precision: the joiner’s skill beside the mason’s.</p>
+        </div>
+      </div>
+      <div class="mat img-r">
+        <div class="mat-img" data-alpha="520,600,730,810" data-reveal="curtain" data-i="2">
+          <div class="media" data-zoom="1.12,1.0,520,810"><img data-src="assets/images/sala-di-bacco.jpg" alt="Painted lunette with a chariot scene above framed panels in Sala di Bacco." decoding="async"></div>
+        </div>
+        <div class="cap mat-word" data-alpha="560,615,730,790" data-rise="60" aria-hidden="true">Fresco</div>
+        <div class="cap mat-copy" data-alpha="590,645,730,780" data-rise="26">
+          <span class="kicker">Material 3 / 5</span>
+          <h2>Fresco</h2>
+          <p>Pigment applied to wet plaster becomes part of the wall itself, so painting and architecture cannot be separated.</p>
+        </div>
+      </div>
+      <div class="mat img-l">
+        <div class="mat-img" data-alpha="740,820,950,1030" data-reveal="curtain" data-i="3">
+          <div class="media" data-zoom="1.12,1.0,740,1030"><img data-src="assets/images/frames/material-ornament.jpg" alt="Gilded plaster rosettes and scrolls on a vaulted ceiling." decoding="async"></div>
+        </div>
+        <div class="cap mat-word" data-alpha="780,835,950,1010" data-rise="60" aria-hidden="true">Ornament</div>
+        <div class="cap mat-copy" data-alpha="810,865,950,1000" data-rise="26">
+          <span class="kicker">Material 4 / 5</span>
+          <h2>Ornament</h2>
+          <p>Stucco, gilding and moulding articulate edges, transitions and hierarchy. Decoration works as a language, not an afterthought.</p>
+        </div>
+      </div>
+      <div class="mat img-r">
+        <div class="mat-img" data-alpha="960,1040,99999,99999" data-reveal="curtain" data-i="4">
+          <div class="media" data-zoom="1.12,1.0,960,1250"><img data-src="assets/images/frames/material-painting.jpg" alt="A portrait in an ornate gilded frame hanging on a decorated wall." decoding="async"></div>
+        </div>
+        <div class="cap mat-word" data-alpha="1000,1055,99999,99999" data-rise="60" aria-hidden="true">Painting</div>
+        <div class="cap mat-copy" data-alpha="1030,1085,99999,99999" data-rise="26">
+          <span class="kicker">Material 5 / 5</span>
+          <h2>Painting</h2>
+          <p>Framed canvases connect the interior to older artistic traditions, presenting portraiture and myth as part of the architectural setting.</p>
+        </div>
+      </div>
+      <div class="vignette"></div>
+      <ol class="index" data-index aria-hidden="true"><li data-for="0"><span></span>Marble</li><li data-for="1"><span></span>Wood</li><li data-for="2"><span></span>Fresco</li><li data-for="3"><span></span>Ornament</li><li data-for="4"><span></span>Painting</li></ol>
+    </div>
+  </section>
+
+  <section class="why" id="why" data-chapter="9" data-name="Why Renaissance Revival?" data-menu="Revival" aria-label="Chapter 9: why Renaissance Revival?">
+    <div class="why-grid">
+      <div class="why-visual">
+        <div class="diagram" data-active="0">
+          <svg viewBox="0 0 2048 1536" role="img" aria-label="Photograph of the Casino Nobile portico with schematic overlays highlighting proportion, symmetry, classical references, ornament and craftsmanship">
+            <image data-href="assets/images/exterior-front-portico.jpg" width="2048" height="1536" preserveAspectRatio="xMidYMid slice"/>
+            <rect width="2048" height="1536" fill="#0d0c0b" opacity=".22"/>
+            <g class="ov ov1"><rect x="560" y="444" width="1056" height="636"/><line x1="560" y1="584" x2="1616" y2="584"/><line x1="560" y1="876" x2="1616" y2="876"/><line x1="810" y1="584" x2="810" y2="1080"/><line x1="1390" y1="584" x2="1390" y2="1080"/></g>
+            <g class="ov ov2"><line class="axis" x1="1100" y1="380" x2="1100" y2="1150"/><path d="M560 760 H1100 M560 736 V784 M1100 736 V784"/><path d="M1100 760 H1616 M1616 736 V784"/></g>
+            <g class="ov ov3"><path d="M1098 448 L772 584 H1432 Z"/><line x1="810" y1="644" x2="810" y2="876"/><line x1="930" y1="644" x2="930" y2="876"/><line x1="1044" y1="644" x2="1044" y2="876"/><line x1="1158" y1="644" x2="1158" y2="876"/><line x1="1272" y1="644" x2="1272" y2="876"/><line x1="1386" y1="644" x2="1386" y2="876"/></g>
+            <g class="ov ov4"><path class="fill" d="M1098 500 L880 584 H1316 Z"/><rect x="776" y="584" width="648" height="56"/></g>
+            <g class="ov ov5"><circle cx="810" cy="650" r="36"/><circle cx="930" cy="650" r="36"/><circle cx="1044" cy="650" r="36"/><circle cx="1158" cy="650" r="36"/><circle cx="1272" cy="650" r="36"/><circle cx="1386" cy="650" r="36"/><rect x="1064" y="960" width="88" height="120"/></g>
+            <g class="ov ov6"><rect x="540" y="424" width="1096" height="676"/></g>
+          </svg>
+        </div>
+        <p class="fig">Schematic overlay on a photograph of the Casino Nobile portico, Villa Torlonia.</p>
+      </div>
+      <div class="why-text">
+        <header class="why-head">
+          <span class="num">09</span>
+          <span class="kicker">Chapter 09</span>
+          <h2>Why Renaissance<br><em>Revival?</em></h2>
+          <p class="def">Renaissance Revival is a nineteenth-century approach to architecture that drew on the forms of fifteenth- and sixteenth-century Italy &mdash; and, through them, on classical antiquity. It asks a simple question: <em>what can an older language still say?</em></p>
+        </header>
+        <article class="concept" data-c="1">
+          <span class="c-num">01</span>
+          <h3>Classical proportion</h3>
+          <p>Heights, widths and intervals follow ratios inherited from antiquity and revived in the Renaissance, so the whole reads as ordered and balanced.</p>
+          <span class="c-look">Look for: the fa&ccedil;ade divides cleanly into base, colonnade and pediment.</span>
+        </article>
+        <article class="concept" data-c="2">
+          <span class="c-num">02</span>
+          <h3>Symmetry</h3>
+          <p>A central axis organises both plan and fa&ccedil;ade: what happens on one side is answered on the other.</p>
+          <span class="c-look">Look for: the doorway, the pediment apex and the middle of the portico share one vertical line.</span>
+        </article>
+        <article class="concept" data-c="3">
+          <span class="c-num">03</span>
+          <h3>Historical references</h3>
+          <p>Temple-front pediments, columns and arches are quoted from Roman and Renaissance sources. This is architecture that cites its own past.</p>
+          <span class="c-look">Look for: the triangular pediment and the row of columns &mdash; a classical temple front.</span>
+        </article>
+        <article class="concept" data-c="4">
+          <span class="c-num">04</span>
+          <h3>Ornament</h3>
+          <p>Mouldings, friezes and painted decoration are applied with purpose, marking hierarchy and emphasising the key parts of a building.</p>
+          <span class="c-look">Look for: the carved band beneath the pediment and the decorated tympanum.</span>
+        </article>
+        <article class="concept" data-c="5">
+          <span class="c-num">05</span>
+          <h3>Craftsmanship</h3>
+          <p>Stone carving, joinery, plastering and painting were essential. Revival depended on skilled hands reproducing older techniques.</p>
+          <span class="c-look">Look for: each column, capital and doorway is shaped, not assembled from a catalogue.</span>
+        </article>
+        <article class="concept" data-c="6">
+          <span class="c-num">06</span>
+          <h3>Reinterpretation</h3>
+          <p>Nineteenth-century architects did not simply copy the Renaissance. They adapted its language to new patrons, technologies and ideas of cultural identity.</p>
+          <span class="c-look">Look for: the whole composition &mdash; historical vocabulary, arranged for a new era.</span>
+        </article>
+        <p class="why-close reveal">Renaissance Revival is not imitation. It is interpretation.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="hgallery strip" id="language" data-hg data-speed="1.0" aria-label="Comparative interiors">
+    <div class="hg-stage">
+      <div class="hg-track">
+        <div class="hg-intro">
+          <span class="kicker">Comparative interiors</span>
+          <h2>The language<br><em>travels</em></h2>
+          <p>Arches, columns, coffers and ornament recur across revival interiors. Here they are seen beyond Villa Torlonia.</p>
+        </div>
+        <figure class="hg-panel sm down" style="--ar:0.6666666666666666">
+          <div class="hg-img"><img src="assets/images/refs/ref-02.jpg" alt="Parlour interior with a carved table, gilt mirror, chandelier and red upholstered chairs." loading="lazy" decoding="async"></div>
+          <figcaption><span class="idx">01</span><em>Parlour &mdash; carved furniture, mirror and chandelier</em></figcaption>
+        </figure>
+        <figure class="hg-panel sm" style="--ar:1.659942363112392">
+          <div class="hg-img"><img src="assets/images/refs/ref-03.jpg" alt="Long gallery with arched niches holding statues and an inlaid marble floor." loading="lazy" decoding="async"></div>
+          <figcaption><span class="idx">02</span><em>Statue gallery &mdash; arcaded niches, inlaid floor</em></figcaption>
+        </figure>
+        <figure class="hg-panel sm down" style="--ar:0.663023679417122">
+          <div class="hg-img"><img src="assets/images/refs/ref-04.jpg" alt="Tall room with a painted ceiling, crystal chandelier and panelled walls above a patterned carpet." loading="lazy" decoding="async"></div>
+          <figcaption><span class="idx">03</span><em>Painted ceiling, chandelier and panelled walls</em></figcaption>
+        </figure>
+        <figure class="hg-panel sm" style="--ar:0.7507507507507507">
+          <div class="hg-img"><img src="assets/images/refs/ref-07.jpg" alt="Stair hall with arches, stone columns and a balustrade." loading="lazy" decoding="async"></div>
+          <figcaption><span class="idx">04</span><em>Stair hall &mdash; arches, columns, balustrade</em></figcaption>
+        </figure>
+        <figure class="hg-panel sm down" style="--ar:1.499267935578331">
+          <div class="hg-img"><img src="assets/images/refs/ref-08.jpg" alt="Gallery hall with paired columns, a balcony and painted panels on red walls." loading="lazy" decoding="async"></div>
+          <figcaption><span class="idx">05</span><em>Gallery hall &mdash; columns, balcony, painted panels</em></figcaption>
+        </figure>
+        <figure class="hg-panel sm" style="--ar:1.4986301369863013">
+          <div class="hg-img"><img src="assets/images/refs/ref-09.jpg" alt="Coffered vaults surrounding an iron-and-glass dome." loading="lazy" decoding="async"></div>
+          <figcaption><span class="idx">06</span><em>Glazed dome &mdash; coffered vaults around iron and glass</em></figcaption>
+        </figure>
+        <figure class="hg-panel sm down" style="--ar:1.5">
+          <div class="hg-img"><img src="assets/images/refs/ref-10.jpg" alt="Painted view of a grand hall with gilded architecture and hanging canvases." loading="lazy" decoding="async"></div>
+          <figcaption><span class="idx">07</span><em>Painted view of a hall &mdash; gilded architecture and canvases</em></figcaption>
+        </figure>
+        <div class="hg-outro"><span class="kicker">Finally</span><h2>Return</h2></div>
+      </div>
+      <div class="hg-progress" aria-hidden="true"><i></i></div>
+    </div>
+  </section>
+
+
+  <!-- ================================================================
+       EXTENDED HISTORICAL DOCUMENTARY — CHAPTERS 10–16
+       These sections intentionally use the existing visual language rather
+       than turning the experience into a conventional slide deck.
+  ================================================================= -->
+
+  <section class="stage-section timeline-doc" id="timeline" style="--len:1280" aria-label="Chapter 10: Villa Torlonia timeline">
+    <i class="marker" data-chapter="10" data-name="A Villa in Time" data-menu="Timeline" data-u="0" data-go="80"></i>
+    <div class="stage">
+      <video class="cinematic-video" data-src="assets/videos/cinematic-exterior.mp4" data-poster="assets/posters/cinematic-exterior.jpg"
+        data-alpha="0,90,900,1000" data-scrub="60,960"
+        data-zoom="1.08,1.0,0,1000" data-drift="-1.2,1.2,0,1000"
+        muted playsinline preload="none" disablepictureinpicture disableremoteplayback tabindex="-1"
+        aria-hidden="true" aria-label="Cinematic approach to Villa Torlonia"></video>
+      <div class="bg-crossfade" data-alpha="880,980,1190,1280" data-zoom="1.06,1.0,880,1280" data-drift="1,-1,880,1280" aria-hidden="true">
+        <img decoding="async" data-src="assets/images/reference/reference-01.jpg" alt="">
+      </div>
+
+<div class="reference-visual reference-timeline" data-alpha="0,80,220,300" data-zoom="1.08,1.0,0,1280" data-drift="3,0,0,1280" aria-hidden="true"><img decoding="async" data-src="assets/images/reference/reference-08.jpg" alt=""/><div class="reference-visual-wash"></div><span>ARCHIVE PLATE 08</span><b>1840 — 1880 · REVIVALISM</b></div>
+      <div class="cap center" data-alpha="0,80,250,310" data-rise="28">
+        <span class="num">10</span><span class="kicker">Chapter 10</span>
+        <h2>A Villa <em>in Time</em></h2>
+        <p>Villa Torlonia becomes easier to understand when its architecture is read as a sequence of commissions, expansions and changing tastes.</p>
+      </div>
+      <div class="timeline-track" aria-label="Villa Torlonia historical timeline">
+        <article class="time-card" data-alpha="250,300,390,440"><span class="year">1797</span><h3>Acquisition</h3><p>Giovanni Torlonia acquired the Villa Colonna estate on the Via Nomentana after receiving the title of marquis.</p><span class="time-tag">A new family status</span></article>
+        <article class="time-card" data-alpha="390,440,550,600"><span class="year">1802–1806</span><h3>Valadier</h3><p>Giuseppe Valadier transformed and expanded the main residence, reorganised the park and strengthened its monumental character.</p><span class="time-tag">Order · symmetry · monumentality</span></article>
+        <article class="time-card" data-alpha="550,600,720,770"><span class="year">1832</span><h3>Caretti</h3><p>Alessandro Torlonia commissioned Giovan Battista Caretti to enrich and expand the estate, bringing an increasingly eclectic programme.</p><span class="time-tag">Decoration becomes architecture</span></article>
+        <article class="time-card" data-alpha="720,770,890,940"><span class="year">1842</span><h3>The Obelisks</h3><p>The grand programme culminated in two pink-granite obelisks dedicated to Giovanni and Anna Maria Torlonia.</p><span class="time-tag">Memory made monumental</span></article>
+        <article class="time-card" data-alpha="890,940,1060,1110"><span class="year">1977–1978</span><h3>Public Villa</h3><p>The property was acquired by the Municipality of Rome in 1977 and opened to the public from 1978.</p><span class="time-tag">Private estate → public heritage</span></article>
+      </div>
+      <div class="timeline-foot" data-alpha="1080,1120,1220,1260"><span>Read the villa as a process, not a single style.</span></div>
+    </div>
+  </section>
+
+  <section class="stage-section compare-doc" id="renaissance-revival" style="--len:1180" aria-label="Chapter 11: Renaissance and Renaissance Revival comparison">
+    <i class="marker" data-chapter="11" data-name="Renaissance vs Revival" data-menu="Renaissance / Revival" data-u="0" data-go="70"></i>
+    <div class="stage">
+      <video class="cinematic-video" data-src="assets/videos/cinematic-palace.mp4" data-poster="assets/posters/cinematic-palace.jpg"
+        data-alpha="0,90,820,900" data-scrub="60,880"
+        data-zoom="1.08,1.0,0,900" data-drift="-1.2,1.2,0,900"
+        muted playsinline preload="none" disablepictureinpicture disableremoteplayback tabindex="-1"
+        aria-hidden="true" aria-label="Cinematic passage through an ornate Renaissance Revival palace hall"></video>
+      <div class="bg-crossfade" data-alpha="800,880,1090,1180" data-zoom="1.06,1.0,800,1180" data-drift="1,-1,800,1180" aria-hidden="true">
+        <img decoding="async" data-src="assets/images/reference/reference-02.jpg" alt="">
+      </div>
+
+<div class="reference-visual reference-renaissance-revival" data-alpha="0,80,220,300" data-zoom="1.08,1.0,0,1280" data-drift="3,0,0,1280" aria-hidden="true"><img decoding="async" data-src="assets/images/reference/reference-09.jpg" alt=""/><div class="reference-visual-wash"></div><span>COMPARATIVE PLATE 09</span><b>RENAISSANCE REVIVAL · MODERN CLASSICISM</b></div>
+      <div class="cap compare-head" data-alpha="0,60,220,280" data-rise="25">
+        <span class="num">11</span><span class="kicker">Chapter 11</span>
+        <h2>Renaissance<br><em>→ Revival</em></h2>
+        <p>The nineteenth-century movement looked backwards — but it was responding to a very different world.</p>
+      </div>
+      <div class="compare-grid">
+        <article class="compare-col old" data-alpha="260,320,880,940">
+          <span class="compare-label">15th–16th century</span><h3>Renaissance</h3>
+          <p class="compare-lead">The original historical culture.</p>
+          <ul><li>Humanism and renewed study of antiquity</li><li>New architectural theories and proportion</li><li>Italian palazzi, churches and civic buildings</li><li>Architecture developing within its own period</li></ul>
+        </article>
+        <div class="compare-arrow" data-alpha="420,470,760,810" aria-hidden="true">→</div>
+        <article class="compare-col new" data-alpha="430,490,920,980">
+          <span class="compare-label">19th century</span><h3>Renaissance Revival</h3>
+          <p class="compare-lead">A historical language reused for new purposes.</p>
+          <ul><li>Historical references become a design vocabulary</li><li>Architects reinterpret older forms for new patrons</li><li>Palaces, clubs, libraries, banks and houses adopt the language</li><li>Eclectic combinations become possible</li></ul>
+        </article>
+      </div>
+      <p class="compare-bottom" data-alpha="930,980,1110,1150">Same visual vocabulary. Different historical moment.</p>
+    </div>
+  </section>
+
+  <section class="stage-section dna-doc" id="dna" style="--len:1500" aria-label="Chapter 12: architectural DNA">
+    <i class="marker" data-chapter="12" data-name="Architectural DNA" data-menu="Architectural DNA" data-u="0" data-go="70"></i>
+    <div class="stage">
+      <video class="cinematic-video" data-src="assets/videos/04-architectural-details.mp4" data-poster="assets/posters/04-architectural-details.jpg"
+        data-alpha="0,90,1080,1160" data-scrub="60,1120"
+        data-zoom="1.08,1.0,0,1160" data-drift="-1.2,1.2,0,1160"
+        muted playsinline preload="none" disablepictureinpicture disableremoteplayback tabindex="-1"
+        aria-hidden="true" aria-label="Camera studying carved wooden doors, panelling and marble arches"></video>
+      <div class="bg-crossfade" data-alpha="1060,1140,1410,1500" data-zoom="1.06,1.0,1060,1500" data-drift="1,-1,1060,1500" aria-hidden="true">
+        <img decoding="async" data-src="assets/images/reference/reference-04.jpg" alt="">
+      </div>
+
+<div class="reference-visual reference-dna" data-alpha="0,80,220,300" data-zoom="1.08,1.0,0,1280" data-drift="3,0,0,1280" aria-hidden="true"><img decoding="async" data-src="assets/images/reference/reference-05.jpg" alt=""/><div class="reference-visual-wash"></div><span>FIELD PLATE 05</span><b>SYMMETRY · CLASSICAL FORM · ORNAMENT</b></div>
+      <div class="cap center dna-head" data-alpha="0,60,200,260" data-rise="25">
+        <span class="num">12</span><span class="kicker">Chapter 12</span><h2>The Architectural <em>DNA</em></h2>
+        <p>Once you know the vocabulary, you can start spotting the style before anyone names it.</p>
+      </div>
+      <div class="dna-orbit" aria-label="Six recurring Renaissance Revival features">
+        <article tabindex="0" aria-label="Explore this architectural feature" data-alpha="210,270,430,490"><span>01</span><h3>Symmetry</h3><p>A strong central axis gives the façade balance and hierarchy.</p><button class="dna-focus-link" type="button">Explore lens</button></article>
+        <article tabindex="0" aria-label="Explore this architectural feature" data-alpha="380,440,600,660"><span>02</span><h3>Rustication</h3><p>Ground floors may be visually heavier, recalling Renaissance palace façades.</p><button class="dna-focus-link" type="button">Explore lens</button></article>
+        <article tabindex="0" aria-label="Explore this architectural feature" data-alpha="550,610,770,830"><span>03</span><h3>Arches</h3><p>Round-headed openings and arcades repeat the language of Italian precedents.</p><button class="dna-focus-link" type="button">Explore lens</button></article>
+        <article tabindex="0" aria-label="Explore this architectural feature" data-alpha="720,780,940,1000"><span>04</span><h3>Columns</h3><p>Columns and pilasters organise entrances, loggias and interior walls.</p><button class="dna-focus-link" type="button">Explore lens</button></article>
+        <article tabindex="0" aria-label="Explore this architectural feature" data-alpha="890,950,1110,1170"><span>05</span><h3>Cornices</h3><p>Strong horizontal lines close compositions and mark levels.</p><button class="dna-focus-link" type="button">Explore lens</button></article>
+        <article tabindex="0" aria-label="Explore this architectural feature" data-alpha="1060,1120,1280,1340"><span>06</span><h3>Ornament</h3><p>Friezes, mouldings, medallions and carved detail turn structure into visual narrative.</p><button class="dna-focus-link" type="button">Explore lens</button></article>
+      </div>
+      <div class="dna-rule" data-alpha="1260,1320,1450,1490"><span>Look → identify → compare → interpret</span></div>
+      <aside class="dna-focus" aria-live="polite" hidden>
+        <button class="dna-focus-close" type="button" aria-label="Close architectural feature panel">Close</button>
+        <span class="kicker">Architectural lens</span>
+        <h3></h3>
+        <p></p>
+        <button class="dna-focus-jump" type="button">Continue to details →</button>
+      </aside>
+    </div>
+  </section>
+
+  <section class="stage-section motive-doc" id="motives" style="--len:1120" aria-label="Chapter 13: why the past returned">
+    <i class="marker" data-chapter="13" data-name="Why the Past Returned" data-menu="Why the Past?" data-u="0" data-go="70"></i>
+    <div class="stage">
+      <video class="cinematic-video" data-src="assets/videos/cinematic-interior.mp4" data-poster="assets/posters/cinematic-interior.jpg"
+        data-alpha="0,90,780,860" data-scrub="60,820"
+        data-zoom="1.08,1.0,0,860" data-drift="-1.2,1.2,0,860"
+        muted playsinline preload="none" disablepictureinpicture disableremoteplayback tabindex="-1"
+        aria-hidden="true" aria-label="Cinematic movement through the interior of Casino Nobile"></video>
+      <div class="bg-crossfade" data-alpha="760,840,1030,1120" data-zoom="1.06,1.0,760,1120" data-drift="1,-1,760,1120" aria-hidden="true">
+        <img decoding="async" data-src="assets/images/refs/ref-03.jpg" alt="">
+      </div>
+
+<div class="reference-visual reference-motives" data-alpha="0,80,220,300" data-zoom="1.08,1.0,0,1280" data-drift="3,0,0,1280" aria-hidden="true"><img decoding="async" data-src="assets/images/reference/reference-03.jpg" alt=""/><div class="reference-visual-wash"></div><span>HISTORICAL PLATE 03</span><b>HISTORY · TRAVEL · IDENTITY</b></div>
+      <div class="cap center" data-alpha="0,60,210,270" data-rise="25">
+        <span class="num">13</span><span class="kicker">Chapter 13</span><h2>Why did the<br><em>past return?</em></h2>
+        <p>There was no single reason. Revival styles sat inside a wider nineteenth-century fascination with history, scholarship, travel, collecting and identity.</p>
+      </div>
+      <div class="motive-cards">
+        <article data-index="01" data-alpha="230,290,430,490"><span>01</span><h3>Archaeology & scholarship</h3><p>New study and documentation made historic buildings and ornament available as references for architects.</p></article>
+        <article data-index="02" data-alpha="380,440,580,640"><span>02</span><h3>Travel & the Grand Tour</h3><p>Travel through Italy exposed patrons and architects to Roman and Renaissance monuments first-hand.</p></article>
+        <article data-index="03" data-alpha="530,590,730,790"><span>03</span><h3>Patronage & prestige</h3><p>Historical languages could give a new building a sense of cultural lineage, ceremony and permanence.</p></article>
+        <article data-index="04" data-alpha="680,740,880,940"><span>04</span><h3>Memory & identity</h3><p>Looking backwards could connect a contemporary institution or family to a longer European story.</p></article>
+      </div>
+      <p class="motive-note" data-alpha="880,930,1050,1090">These are interpretive lenses, not a single universal explanation.</p>
+    </div>
+  </section>
+
+  <section class="stage-section archive-return" id="archive-return" style="--len:1280" aria-label="Chapter 14: reading the visual archive">
+    <i class="marker" data-chapter="14" data-name="Read the Archive" data-menu="Read the Archive" data-u="0" data-go="70"></i>
+    <div class="stage">
+      <video class="cinematic-video" data-src="assets/videos/cinematic-detail.mp4" data-poster="assets/posters/cinematic-detail.jpg"
+        data-alpha="0,90,620,700" data-scrub="60,660"
+        data-zoom="1.08,1.0,0,700" data-drift="-1.4,1.4,0,700"
+        muted playsinline preload="none" disablepictureinpicture disableremoteplayback tabindex="-1"
+        aria-hidden="true" aria-label="Cinematic close view of Renaissance Revival wall ornament and materials"></video>
+      <video class="cinematic-video" data-src="assets/videos/03-grand-interior.mp4" data-poster="assets/posters/03-grand-interior.jpg"
+        data-alpha="620,700,1190,1280" data-scrub="620,1240"
+        data-zoom="1.06,1.0,620,1280" data-drift="-1.3,1.3,620,1280"
+        muted playsinline preload="none" disablepictureinpicture disableremoteplayback tabindex="-1"
+        aria-hidden="true" aria-label="Camera gliding through arches and repeating architectural rhythm"></video>
+
+<div class="reference-visual reference-archive-return" data-alpha="0,80,220,300" data-zoom="1.08,1.0,0,1280" data-drift="3,0,0,1280" aria-hidden="true"><img decoding="async" data-src="assets/images/reference/reference-10.jpg" alt=""/><div class="reference-visual-wash"></div><span>ARCHIVE PLATE 10</span><b>THE VISUAL LANGUAGE, REASSEMBLED</b></div>
+      <div class="cap archive-title" data-alpha="0,70,220,300" data-rise="28">
+        <span class="num">14</span><span class="kicker">Chapter 14</span>
+        <h2>Read the<br><em>archive</em></h2>
+        <p>Instead of leaving Villa Torlonia behind, return to the photographs and ask what the architecture is actually showing us.</p>
+      </div>
+
+      <div class="archive-wall" aria-label="Existing project image archive">
+        <figure data-alpha="190,250,520,590"><img decoding="async" data-src="assets/images/refs/ref-09.jpg" alt="Existing project photograph showing a large historic interior dome"><figcaption>LIGHT</figcaption></figure>
+        <figure data-alpha="300,360,630,700"><img decoding="async" data-src="assets/images/refs/ref-03.jpg" alt="Existing project photograph showing a long historic interior"><figcaption>AXIS</figcaption></figure>
+        <figure data-alpha="410,470,740,810"><img decoding="async" data-src="assets/images/refs/ref-11.jpg" alt="Existing project photograph showing a decorated historic ceiling"><figcaption>ORNAMENT</figcaption></figure>
+        <figure data-alpha="520,580,850,920"><img decoding="async" data-src="assets/images/refs/ref-08.jpg" alt="Existing project photograph showing a richly decorated historic room"><figcaption>COLOUR</figcaption></figure>
+        <figure data-alpha="630,690,960,1030"><img decoding="async" data-src="assets/images/refs/ref-07.jpg" alt="Existing project photograph showing an architectural arcade"><figcaption>REPETITION</figcaption></figure>
+      </div>
+
+      <p class="archive-note" data-alpha="900,960,1140,1190">A revival language becomes easier to understand when you stop reading it as decoration and start reading its repeated architectural decisions.</p>
+    </div>
+  </section>
+
+  <section class="stage-section return-inside" id="return-inside" style="--len:1420" aria-label="Chapter 15: return inside Villa Torlonia">
+    <i class="marker" data-chapter="15" data-name="Return Inside" data-menu="Return Inside" data-u="0" data-go="70"></i>
+    <div class="stage">
+<div class="reference-visual reference-return-inside" data-alpha="0,80,220,300" data-zoom="1.08,1.0,0,1280" data-drift="3,0,0,1280" aria-hidden="true"><img decoding="async" data-src="assets/images/reference/reference-06.jpg" alt=""/><div class="reference-visual-wash"></div><span>INTERIOR PLATE 06</span><b>VICTORIAN GRANDEUR · CRAFT</b></div>
+      <div class="return-video-wrap" data-alpha="0,80,760,840">
+        <video class="return-video cinematic-video" data-src="assets/videos/cinematic-art.mp4" data-poster="assets/posters/cinematic-art.jpg"
+          data-scrub="80,800" data-zoom="1.07,1.0,0,840" data-drift="-1,1,0,840"
+          muted playsinline preload="none" disablepictureinpicture aria-label="Cinematic movement through the art gallery"></video>
+      </div>
+      <div class="return-video-wrap" data-alpha="740,820,1320,1420">
+        <video class="return-video cinematic-video" data-src="assets/videos/cinematic-interior.mp4" data-poster="assets/posters/cinematic-interior.jpg"
+          data-scrub="740,1380" data-zoom="1.06,1.0,740,1420" data-drift="-1,1,740,1420"
+          muted playsinline preload="none" disablepictureinpicture aria-label="Cinematic movement deeper into the villa's interior rooms"></video>
+      </div>
+      <div class="return-video-shade"></div>
+      <div class="cap return-copy" data-alpha="40,110,270,340" data-rise="30">
+        <span class="num">15</span><span class="kicker">Chapter 15</span>
+        <h2>Return<br><em>inside</em></h2>
+        <p>The story becomes tangible in the rooms: painted surfaces, framed images, carved details, mirrors, columns and carefully controlled views.</p>
+      </div>
+
+      <div class="return-cards">
+        <article data-alpha="360,420,570,630"><img decoding="async" data-src="assets/images/sala-di-alessandro.jpg" alt="Sala di Alessandro in Villa Torlonia"><span>SPACE</span><b>Sala di Alessandro</b></article>
+        <article data-alpha="520,580,730,790"><img decoding="async" data-src="assets/images/camera-di-psiche.jpg" alt="Camera di Psiche decorated interior"><span>MYTH</span><b>Camera di Psiche</b></article>
+        <article data-alpha="680,740,890,950"><img decoding="async" data-src="assets/images/sala-di-bacco.jpg" alt="Sala di Bacco decorated interior"><span>NARRATIVE</span><b>Sala di Bacco</b></article>
+        <article data-alpha="840,900,1050,1110"><img decoding="async" data-src="assets/images/camera-dei-poeti.jpg" alt="Camera dei Poeti decorated ceiling and walls"><span>DETAIL</span><b>Camera dei Poeti</b></article>
+      </div>
+
+      <p class="return-note" data-alpha="1110,1170,1320,1370">The official museum describes the Casino Nobile as a richly decorated nineteenth-century residence, with Neo-Renaissance, Neo-Gothic, Neoclassical and Egyptian rooms.</p>
+    </div>
+  </section>
+
+  <section class="stage-section detail-reading" id="detail-reading" style="--len:1260" aria-label="Chapter 16: read the building through details">
+    <i class="marker" data-chapter="16" data-name="Read the Details" data-menu="Read the Details" data-u="0" data-go="70"></i>
+    <div class="stage">
+      <video class="cinematic-video" data-src="assets/videos/cinematic-detail.mp4" data-poster="assets/posters/cinematic-detail.jpg"
+        data-alpha="0,90,900,980" data-scrub="60,940"
+        data-zoom="1.08,1.0,0,980" data-drift="-1.2,1.2,0,980"
+        muted playsinline preload="none" disablepictureinpicture disableremoteplayback tabindex="-1"
+        aria-hidden="true" aria-label="Cinematic close-up of architectural ornament and painted detail"></video>
+      <div class="bg-crossfade" data-alpha="880,960,1170,1260" data-zoom="1.06,1.0,880,1260" data-drift="1,-1,880,1260" aria-hidden="true">
+        <img decoding="async" data-src="assets/images/frames/material-wood.jpg" alt="">
+      </div>
+
+<div class="reference-visual reference-detail-reading" data-alpha="0,80,220,300" data-zoom="1.08,1.0,0,1280" data-drift="3,0,0,1280" aria-hidden="true"><img decoding="async" data-src="assets/images/reference/reference-07.jpg" alt=""/><div class="reference-visual-wash"></div><span>DETAIL PLATE 07</span><b>ART · ORNAMENT · CRAFT</b></div>
+      <div class="detail-main" data-alpha="-1,-1,99999,99999">
+        <img decoding="async" data-src="assets/images/frames/material-marble.jpg" alt="Existing project close-up of marble architectural detailing">
+      </div>
+      <div class="detail-strip">
+        <figure data-alpha="120,180,380,440"><img decoding="async" data-src="assets/images/frames/final-columns.jpg" alt="Existing project close-up of columns"><figcaption>COLUMNS</figcaption></figure>
+        <figure data-alpha="280,340,540,600"><img decoding="async" data-src="assets/images/frames/material-ornament.jpg" alt="Existing project close-up of ornament"><figcaption>ORNAMENT</figcaption></figure>
+        <figure data-alpha="440,500,700,760"><img decoding="async" data-src="assets/images/frames/material-wood.jpg" alt="Existing project close-up of carved wood"><figcaption>WOOD</figcaption></figure>
+        <figure data-alpha="600,660,860,920"><img decoding="async" data-src="assets/images/frames/material-painting.jpg" alt="Existing project close-up of framed painting"><figcaption>PAINTING</figcaption></figure>
+      </div>
+      <div class="cap detail-copy" data-alpha="30,100,230,300" data-rise="24">
+        <span class="num">16</span><span class="kicker">Chapter 16</span>
+        <h2>Look closer.<br><em>Then connect.</em></h2>
+        <p>Across the project archive, the same visual logic keeps returning: structure frames ornament, ornament frames images, and rooms guide the eye toward a sequence of experiences.</p>
+      </div>
+      <div class="detail-quote" data-alpha="900,960,1130,1180">Architecture is remembered through details.</div>
+    </div>
+  </section>
+
+  <section class="stage-section final" id="final" style="--len:980" aria-label="Chapter 17: final reflection">
+    <i class="marker" data-chapter="17" data-name="Return to the Villa" data-menu="Return to the Villa" data-u="0" data-go="120"></i>
+    <div class="stage">
+<div class="reference-visual reference-final" data-alpha="0,80,220,300" data-zoom="1.08,1.0,0,1280" data-drift="3,0,0,1280" aria-hidden="true"><img decoding="async" data-src="assets/images/reference/reference-11.jpg" alt=""/><div class="reference-visual-wash"></div><span>CLOSING PLATE 11</span><b>THE PAST, REIMAGINED</b></div>
+      <div class="final-cinematic">
+        <video class="cinematic-video" data-src="assets/videos/cinematic-exterior.mp4" data-poster="assets/posters/cinematic-exterior.jpg"
+          data-alpha="0,90,640,760" data-scrub="40,700" data-zoom="1.14,1.0,0,760" data-drift="-1.4,1.4,0,760"
+          muted playsinline preload="none" disablepictureinpicture aria-hidden="true" aria-label="Cinematic return to the exterior of Villa Torlonia"></video>
+        <div class="bg-crossfade" data-alpha="620,720,900,980" data-zoom="1.05,1.0,620,980" data-drift="0,0,620,980" aria-hidden="true">
+          <img decoding="async" data-src="assets/images/exterior-casino-nobile.jpg" alt="">
+        </div>
+      </div>
+      <div class="final-video-ghost" data-alpha="360,430,650,720">
+        <video data-src="assets/videos/01-approach.mp4" poster="assets/posters/01-approach.jpg" muted playsinline preload="none" aria-hidden="true"></video>
+      </div>
+      <div class="veil" data-curve="0:0.84,400:0.70,720:0.76,980:0.82"></div>
+      <div class="vignette"></div>
+      <div class="cap final-cap" data-alpha="60,130,280,360" data-rise="30">
+        <span class="kicker">Chapter 17 &mdash; Return to the Villa</span>
+        <h2 class="huge">The past,<br><em>reinterpreted.</em></h2>
+        <p class="closing">Renaissance Revival is not simply a copy of Renaissance architecture. It is a nineteenth-century conversation with the past — visible in buildings, rooms, materials and memory.</p>
+      </div>
+      <div class="final-stamp" data-alpha="540,600,790,850">
+        <span>RENAISSANCE REVIVAL</span>
+        <i></i>
+        <small>Architecture · Art · Memory</small>
+      </div>
+      <div class="black" data-curve="0:0,760:0,900:1,99999:1"></div>
+    </div>
+  </section>
+</main>
+
+
+<section class="sources" id="sources" aria-label="Sources and further reading">
+  <div class="sources-inner">
+    <span class="kicker">Archive &amp; further reading</span>
+    <h2>Sources behind the story</h2>
+    <p class="sources-lede">The historical timeline and Villa Torlonia details are grounded in the official museum documentation below. Comparative examples are included as documented case studies for presentation and discussion.</p>
+    <div class="source-grid">
+      <a href="https://www.museivillatorlonia.it/en/infopage/villa-torlonia" target="_blank" rel="noopener"><span>01</span><b>Musei di Villa Torlonia</b><small>Villa Torlonia · historical timeline</small></a>
+      <a href="https://museivillatorlonia.it/en/casino_nobile/il_casino_nobile" target="_blank" rel="noopener"><span>02</span><b>Musei di Villa Torlonia</b><small>Casino Nobile · Valadier &amp; Caretti</small></a>
+      <a href="https://museivillatorlonia.it/en/il_museo/editoriale" target="_blank" rel="noopener"><span>03</span><b>Musei di Villa Torlonia</b><small>Presentation · museum and restoration context</small></a>
+      <a href="https://www.reformclub.com/The_Club/History_Architecture" target="_blank" rel="noopener"><span>04</span><b>Reform Club</b><small>History &amp; Architecture · Charles Barry</small></a>
+      <a href="https://s-media.nyc.gov/agencies/lpc/lp/0955.pdf" target="_blank" rel="noopener"><span>05</span><b>NYC Landmarks</b><small>McKim, Mead &amp; White · Renaissance revival examples</small></a>
+      <a href="https://s-media.nyc.gov/agencies/lpc/lp/2558.pdf" target="_blank" rel="noopener"><span>06</span><b>NYC Landmarks</b><small>Renaissance Revival style context</small></a>
+    </div>
+    <p class="source-note">Last checked for this build: September 2026. Dates and attributions should still be presented as historical documentation rather than as a claim that Villa Torlonia represents one pure architectural style.</p>
+  </div>
+</section>
+
+<footer class="credits">
+  <p class="brand">Renaissance Revival</p>
+  <p>A university minor project &mdash; architecture, art and the return of classical ideals.</p>
+  <p class="small">Still photographs: Villa Torlonia, Casino Nobile, Rome, and comparative interiors, as supplied for this project. Room and artist attributions follow the titles of the source photographs. Historical dates and Villa Torlonia context are cross-checked against the official Musei di Villa Torlonia sources listed above. Video sequences are illustrative cinematic interpretations rather than documentary footage. Simulated viewpoint effects use single photographs and are not 360&deg; panoramas.</p>
+  <button class="to-top" type="button">Return to the beginning</button>
+</footer>
+
+<script src="assets/vendor/gsap.min.js"></script>
+<script src="assets/vendor/ScrollTrigger.min.js"></script>
+<script src="assets/vendor/lenis.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
